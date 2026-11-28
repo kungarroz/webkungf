@@ -98,7 +98,7 @@ La página `/portfolio/` (y `/en/portfolio/`, `/zh/portfolio/`) enseña **todas 
 
 ## Panel de publicación (`/admin/`)
 
-Una página privada para crear y editar **reviews** y **notas** del blog sin pasar por GitHub: título, descripción, fecha, etiquetas, fotos (arrastradas), texto con botones de formato, y opcionalmente inglés y chino (con traducción automática por Claude). Al pulsar «Publicar» guarda todo en GitHub en un solo commit y Cloudflare vuelve a desplegar la web (1–2 minutos).
+Una página privada para crear y editar **reviews** y **notas** del blog sin pasar por GitHub: título, descripción, fecha, etiquetas, foto de portada, un **contenido en bloques** (texto, sección y foto, en el orden en que salen; se mueven con las flechas ↑ ↓ y se añaden con «+ Texto», «+ Sección» y «+ Foto» entre cualquier par de bloques) y, opcionalmente, inglés y chino (con traducción automática por Claude). Al pulsar «Publicar» guarda todo en GitHub en un solo commit y Cloudflare vuelve a desplegar la web (1–2 minutos).
 
 - Las fotos se reducen (800 y 1600 px) y se les quita el EXIF y el GPS **en el navegador** antes de subirlas, así que no hace falta ImageMagick ni Python. Los originales no se guardan: conserva los tuyos.
 - Se puede editar una entrada existente (elige «Editar una existente» y pulsa «Cargar») y añadir más fotos.

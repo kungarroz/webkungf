@@ -96,32 +96,28 @@
         </div>
       </div>
 
-      <!-- FOTOS -->
+      <!-- PORTADA -->
       <div class="a-campo">
-        <p class="a-etiqueta" id="a-l-fotos">Fotos</p>
-        <div id="a-zona" class="a-zona" tabindex="0" role="button" aria-labelledby="a-l-fotos" aria-describedby="a-zona-txt">
-          <span id="a-zona-txt">Arrastra las fotos aquí o pulsa para elegirlas</span>
-          <input id="a-fotos" type="file" accept="image/jpeg,image/png,image/webp,image/heic" multiple hidden>
+        <p class="a-etiqueta" id="a-l-portada">Foto de portada</p>
+        <div class="a-portada" id="a-portada">
+          <img id="a-portada-img" alt="" hidden width="160" height="120">
+          <div class="a-portada-acc">
+            <button type="button" class="a-boton a-secundario" id="a-portada-elegir">Elegir foto</button>
+            <button type="button" class="a-enlace" id="a-portada-quitar" hidden>Quitar</button>
+            <input id="a-portada-archivo" type="file" accept="image/jpeg,image/png,image/webp,image/heic" hidden>
+          </div>
+          <label id="a-portada-reusar-caja" class="a-reusar" hidden>Usar una foto ya subida
+            <select id="a-portada-reusar"></select>
+          </label>
         </div>
-        <p class="a-ayuda">Se reducen en tu dispositivo y se les quitan los datos de la cámara y el GPS antes de subirlas. Máximo 14 fotos por publicación.</p>
-        <ul id="a-lista-fotos" class="a-fotos"></ul>
+        <p class="a-ayuda">Sale arriba del todo y en el listado. Se reduce en tu dispositivo y se le quitan los datos de la cámara y el GPS. Máximo 14 fotos nuevas por publicación.</p>
       </div>
 
-      <!-- TEXTO EN ESPAÑOL -->
+      <!-- CONTENIDO EN ESPAÑOL: bloques de texto, secciones y fotos, en el orden en que salen -->
       <div class="a-campo">
-        <div class="a-etiquetaFila">
-          <label for="a-cuerpo-es">Texto</label>
-          <div class="a-herramientas" role="group" aria-label="Formato">
-            <button type="button" data-fmt="h2">Sección</button>
-            <button type="button" data-fmt="h3">Subsección</button>
-            <button type="button" data-fmt="negrita">Negrita</button>
-            <button type="button" data-fmt="lista">Lista</button>
-            <button type="button" data-fmt="tabla" id="a-fmt-tabla" hidden>Ficha técnica</button>
-            <button type="button" data-fmt="linea">Línea</button>
-          </div>
-        </div>
-        <textarea id="a-cuerpo-es" rows="16" required></textarea>
-        <p class="a-ayuda">Escribe normal. Las secciones se marcan con «Sección»; las fotos se colocan con «Insertar» en cada foto de arriba.</p>
+        <p class="a-etiqueta" id="a-l-contenido">Contenido</p>
+        <div id="a-bloques" class="a-bloques" aria-labelledby="a-l-contenido"></div>
+        <p class="a-ayuda">Añade bloques con <strong>+ Texto</strong>, <strong>+ Sección</strong> y <strong>+ Foto</strong>, y muévelos con las flechas. En un bloque de texto vale escribir normal; los botones de formato son opcionales.</p>
       </div>
 
       <!-- IDIOMAS -->
